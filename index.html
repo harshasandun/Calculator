@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calc" role="application" aria-label="Calculator">
+    <div class="topbar">
+      <div class="brand" aria-hidden="true">
+        <span class="dot"></span>
+        <span>Vanilla Calculator</span>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme (L/D)">Toggle Theme</button>
+    </div>
+
+    <section class="display" aria-live="polite" aria-atomic="true">
+      <div class="history" id="history" title="History"></div>
+      <div class="result" id="result" title="Current value">0</div>
+    </section>
+
+    <section class="keys" aria-label="Calculator keys">
+      <button class="key ac" data-action="clear" title="All Clear (Esc)">AC</button>
+      <button class="key" data-action="backspace" title="Backspace (⌫)">⌫</button>
+      <button class="key op" data-action="percent" title="Percent (%)">%</button>
+      <button class="key op" data-op="/" title="Divide (/)">÷</button>
+
+      <button class="key" data-num="7">7</button>
+      <button class="key" data-num="8">8</button>
+      <button class="key" data-num="9">9</button>
+      <button class="key op" data-op="*" title="Multiply (*)">×</button>
+
+      <button class="key" data-num="4">4</button>
+      <button class="key" data-num="5">5</button>
+      <button class="key" data-num="6">6</button>
+      <button class="key op" data-op="-" title="Subtract (-)">−</button>
+
+      <button class="key" data-num="1">1</button>
+      <button class="key" data-num="2">2</button>
+      <button class="key" data-num="3">3</button>
+      <button class="key op" data-op="+" title="Add (+)">+</button>
+
+      <button class="key wide" data-num="0">0</button>
+      <button class="key" data-action="decimal" title="Decimal (.)">.</button>
+      <button class="key eq" data-action="equals" title="Equals (= or Enter)">=</button>
+    </section>
+
+    <div class="footer">
+      Keyboard: <span class="kbd">0–9</span> <span class="kbd">+</span> <span class="kbd">-</span> <span class="kbd">*</span> <span class="kbd">/</span> <span class="kbd">%</span> <span class="kbd">.</span> <span class="kbd">Enter</span> <span class="kbd">Backspace</span> <span class="kbd">Esc</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
